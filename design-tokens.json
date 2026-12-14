@@ -1,0 +1,37 @@
+{
+  "brand": {
+    "name": "AnisSecurity",
+    "tagline": "Learn / Build / Defend"
+  },
+  "color": {
+    "background": "#070b0d",
+    "backgroundSoft": "#0b1112",
+    "panel": "#101714",
+    "text": "#f3f4eb",
+    "textMuted": "#a9b5b0",
+    "signal": "#c7ff50",
+    "mint": "#8edbc2",
+    "amber": "#dfa668",
+    "border": "rgba(183, 205, 186, 0.14)"
+  },
+  "typography": {
+    "display": "\"Space Grotesk\", \"Segoe UI\", sans-serif",
+    "body": "\"DM Sans\", \"Segoe UI\", sans-serif"
+  },
+  "spacingPx": [4, 8, 12, 16, 24, 32, 48, 64, 80],
+  "radiiPx": {
+    "small": 7,
+    "medium": 12,
+    "large": 16
+  },
+  "motion": {
+    "fastMs": 180,
+    "normalMs": 260,
+    "reducedMotion": "Render the globe once without animation."
+  },
+  "breakpointsPx": {
+    "compact": 480,
+    "mobile": 720,
+    "tablet": 960
+  }
+}
