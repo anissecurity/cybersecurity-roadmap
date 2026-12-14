@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600">
+  <defs>
+    <linearGradient id="shade" x1="0" x2="1">
+      <stop offset="0" stop-color="#050b16" stop-opacity=".98"/>
+      <stop offset=".48" stop-color="#07111f" stop-opacity=".84"/>
+      <stop offset=".78" stop-color="#07111f" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#050b16" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <radialGradient id="flare">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#8be9ff" stroke-opacity=".12" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="600" fill="url(#shade)"/>
+  <rect width="1600" height="600" fill="url(#grid)" opacity=".30"/>
+  <ellipse cx="1360" cy="295" rx="310" ry="290" fill="url(#flare)"/>
+
+  <rect width="7" height="600" fill="url(#accent)"/>
+  <rect x="92" y="0" width="1416" height="3" fill="url(#accent)" opacity=".80"/>
+
+  <g fill="none" stroke="#67e8f9" stroke-opacity=".72">
+    <circle cx="1330" cy="304" r="152" stroke-width="1.5"/>
+    <circle cx="1330" cy="304" r="124" stroke-width="1" stroke-dasharray="4 12"/>
+    <circle cx="1330" cy="304" r="90" stroke-width="1" stroke-opacity=".42"/>
+    <path d="M1178 304h-78v-54h-43M1482 304h62v63h34M1330 152v-58h68V70" stroke-width="2"/>
+    <path d="M1330 456v58h-94v36M1240 214l-43-43h-68M1420 390l40 40h58" stroke-width="1.5"/>
+  </g>
+  <g fill="#a5f3fc" filter="url(#glow)">
+    <circle cx="1096" cy="250" r="4"/>
+    <circle cx="1578" cy="367" r="4"/>
+    <circle cx="1398" cy="70" r="4"/>
+    <circle cx="1236" cy="550" r="4"/>
+  </g>
+
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="126" y="164" fill="#67e8f9" font-size="18" font-weight="700" letter-spacing="5">A PRACTICAL LEARNING PATH</text>
+    <text x="120" y="264" fill="#f8fafc" font-size="76" font-weight="700" letter-spacing="1">CYBERSECURITY</text>
+    <text x="120" y="354" fill="#f8fafc" font-size="76" font-weight="700" letter-spacing="1">ROADMAP</text>
+    <rect x="124" y="393" width="92" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="124" y="445" fill="#dbeafe" font-size="24" font-weight="400">Learn with purpose. Practice in safe labs.</text>
+    <text x="124" y="480" fill="#dbeafe" font-size="24" font-weight="400">Build skills you can demonstrate.</text>
+    <text x="124" y="548" fill="#a5f3fc" font-size="15" font-weight="700" letter-spacing="3">FOUNDATIONS  /  CERTIFICATIONS  /  CTF</text>
+  </g>
+</svg>

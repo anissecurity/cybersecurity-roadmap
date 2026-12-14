@@ -1,4 +1,16 @@
-# Cybersecurity Roadmap
+<p align="center">
+  <img src="assets/cybersecurity-banner.png" alt="Cybersecurity Roadmap: learn with purpose, practice in safe labs, build skills you can demonstrate" width="100%">
+</p>
+
+<h1 align="center">Cybersecurity Roadmap</h1>
+
+<p align="center">
+  <a href="ROADMAP.md"><img src="https://img.shields.io/badge/ROADMAP-24%20WEEKS-22d3ee?style=for-the-badge&labelColor=0b1220" alt="24-week roadmap"></a>
+  <a href="CERTIFICATIONS.md"><img src="https://img.shields.io/badge/CERTIFICATIONS-ROLE--BASED-818cf8?style=for-the-badge&labelColor=0b1220" alt="Role-based certification guide"></a>
+  <a href="CTF.md"><img src="https://img.shields.io/badge/PRACTICE-AUTHORIZED%20LABS-34d399?style=for-the-badge&labelColor=0b1220" alt="Practice only in authorized labs"></a>
+</p>
+
+<p align="center"><sub>Server-room photo via <a href="assets/IMAGE-CREDITS.md">Unsplash</a>. Banner artwork created for this project.</sub></p>
 
 **A practical, beginner-friendly guide to learning cybersecurity through fundamentals, hands-on labs, certifications, and CTFs.**
 
