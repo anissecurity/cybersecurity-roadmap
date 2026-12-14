@@ -5,7 +5,7 @@
 - **Name:** AnisSecurity
 - **Purpose:** Help curious beginners build practical cybersecurity skills and learn to protect people and systems responsibly.
 - **Voice:** Clear, encouraging, grounded, and respectful. Explain jargon; never promise a job or a shortcut.
-- **Signature idea:** A living network globe represents curiosity growing into a connected, protective skill set.
+- **Signature idea:** A living network globe and a tactile 3D learning path represent curiosity growing into a connected, protective skill set.
 
 ## Visual system
 
@@ -33,6 +33,7 @@ The site is created by AnisSecurity. Copyright © 2026 AnisSecurity. All rights 
 ## Interaction and accessibility
 
 - The 3D network globe is drawn in a dependency-free canvas and responds gently to pointer movement.
+- Roadmap milestones tilt subtly with a fine pointer and connect into a single path; each phase ends with a concrete, confidence-building outcome.
 - The globe pauses when it leaves the viewport or the browser tab is hidden. Reduced-motion preferences and lower-power devices receive a still render.
 - Roadmap checkmarks are buttons, keyboard-operable, and saved only in the visitor's browser storage. Reset removes the saved state.
 - Keep landmarks, heading order, visible focus, adequate contrast, descriptive names, and reduced-motion behavior intact when changing the page.

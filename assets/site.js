@@ -203,6 +203,29 @@
     resize();
   }
 
+  const tiltCards = document.querySelectorAll("[data-tilt-card]");
+  const reducedMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  for (const card of tiltCards) {
+    card.addEventListener("pointermove", (event) => {
+      if (reducedMotionPreference.matches || event.pointerType !== "mouse") return;
+      const bounds = card.getBoundingClientRect();
+      const horizontal = (event.clientX - bounds.left) / bounds.width - 0.5;
+      const vertical = (event.clientY - bounds.top) / bounds.height - 0.5;
+      card.style.setProperty("--tilt-x", `${(-vertical * 5).toFixed(2)}deg`);
+      card.style.setProperty("--tilt-y", `${(horizontal * 6).toFixed(2)}deg`);
+      card.style.setProperty("--pointer-x", `${((horizontal + 0.5) * 100).toFixed(1)}%`);
+      card.style.setProperty("--pointer-y", `${((vertical + 0.5) * 100).toFixed(1)}%`);
+    });
+
+    card.addEventListener("pointerleave", () => {
+      card.style.setProperty("--tilt-x", "0deg");
+      card.style.setProperty("--tilt-y", "0deg");
+      card.style.setProperty("--pointer-x", "75%");
+      card.style.setProperty("--pointer-y", "22%");
+    });
+  }
+
   const progressButtons = Array.from(document.querySelectorAll(".progress-step"));
   const progressCount = document.getElementById("progress-count");
   const progressFill = document.getElementById("progress-fill");
